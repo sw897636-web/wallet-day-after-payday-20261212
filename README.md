@@ -6,8 +6,8 @@
 
 An entry for the make.fun bounty "Your Wallet the Day After Payday: One Honest Line".
 
-> Payday I held $1,055.37 and felt cocky; by noon the $612 insurance autopay, Mom's $400 'quick loan,' and $43 of emergency tacos left me rich in loyalty points and 37 cents.
+> At 12:01 a.m. I was a vault holding $1,055.37; by 12:03, $612 insurance, Mom's $400 'quick loan,' and $43 in 1 a.m. tacos left me guarding 37 cents and loyalty points.
 
-The line is 172 characters (172 bytes in UTF-8), measured with Python `len()`.
+The line is 167 characters (167 bytes in UTF-8), measured with Python `len()`.
 
 Run `python3 main.py`; it writes the line to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (or `/output`).
